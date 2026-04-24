@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Digital Agency - We build cutting-edge web solutions, SEO strategies, and marketing that converts.">
+    <title>Digital Agency - Responsive Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Skip to main content -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#home" class="logo" aria-label="Digital Agency Home">
+                Digital Agency
+            </a>
+
+            <ul class="nav-links" role="menubar">
+                <li role="none"><a href="#home" role="menuitem">Home</a></li>
+                <li role="none"><a href="#about" role="menuitem">About</a></li>
+                <li role="none"><a href="#services" role="menuitem">Services</a></li>
+                <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
+            </ul>
+
+            <div style="display: flex; align-items: center;">
+                <button id="darkModeToggle" class="dark-toggle" aria-label="Toggle Dark Mode">
+                    🚀
+                </button>
+
+                <button id="hamburger" class="hamburger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobileMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+            <ul>
+                <li><a href="#home" class="mobile-link">Home</a></li>
+                <li><a href="#about" class="mobile-link">About</a></li>
+                <li><a href="#services" class="mobile-link">Services</a></li>
+                <li><a href="#contact" class="mobile-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <!-- HERO SECTION -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>We Build Digital Experiences</h1>
+                <p>Transform your business with cutting-edge web solutions, SEO strategies, and marketing that converts.</p>
+                <a href="#services" class="cta-button">Get Started</a>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section id="services" class="services">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <!-- Service Card 1 -->
+                <article class="service-card">
+                    <span class="service-icon" aria-hidden="true">🔍</span>
+                    <h3>SEO Optimization</h3>
+                    <p>Rank higher on Google with our proven SEO strategies that drive organic traffic and boost conversions.</p>
+                </article>
+
+                <!-- Service Card 2 -->
+                <article class="service-card">
+                    <span class="service-icon" aria-hidden="true">💻</span>
+                    <h3>Web Development</h3>
+                    <p>Custom, responsive websites built with modern technologies that scale with your business.</p>
+                </article>
+
+                <!-- Service Card 3 -->
+                <article class="service-card">
+                    <span class="service-icon" aria-hidden="true">📈</span>
+                    <h3>Digital Marketing</h3>
+                    <p>Comprehensive marketing campaigns across social media, email, and PPC to grow your audience.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="footer">
+        <div class="social-links">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+        </div>
+        <p>&copy; 2026 DigitalAgency. All rights reserved</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
+
